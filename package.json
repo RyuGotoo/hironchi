@@ -1,0 +1,12 @@
+{
+  "name": "hironchi-storybook",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.27.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node --check public/app.js && node --check scripts/dev.mjs && node --check scripts/build.mjs"
+  }
+}
