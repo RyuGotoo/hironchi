@@ -32,25 +32,6 @@ dialog.querySelectorAll('a').forEach(link => link.addEventListener('click', even
   target.setAttribute('tabindex', '-1');
   target.focus({ preventScroll: true });
 }));
-const tabs = [...document.querySelectorAll('[role="tab"]')];
-function selectTab(tab) {
-  tabs.forEach(item => {
-    const selected = item === tab;
-    item.setAttribute('aria-selected', String(selected));
-    item.tabIndex = selected ? 0 : -1;
-    document.getElementById(item.getAttribute('aria-controls')).hidden = !selected;
-  });
-}
-tabs.forEach((tab, index) => {
-  tab.addEventListener('click', () => selectTab(tab));
-  tab.addEventListener('keydown', event => {
-    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
-    event.preventDefault();
-    const next = event.key === 'Home' ? tabs[0] : event.key === 'End' ? tabs.at(-1) : tabs[(index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length];
-    selectTab(next);
-    next.focus();
-  });
-});
 let framePending = false;
 function updateProgress() {
   const range = document.documentElement.scrollHeight - innerHeight;
