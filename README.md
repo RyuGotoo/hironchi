@@ -27,7 +27,7 @@ pnpm build
 ```
 
 `check` はJavaScriptの構文を確認し、`build` は公開用ファイルを `dist/` に生成する。
-Cloudflare Pagesでは、ビルドコマンドを `pnpm build`、出力ディレクトリを `dist` に設定する。
+Cloudflare Workers Buildsでは、Root directoryを `/`、Build commandを `pnpm build`、Deploy commandを `npx wrangler deploy --assets ./dist` に設定する。Worker名・互換性日付・公開フォルダは `wrangler.json` に定義する。
 
 ### 実装内容
 
