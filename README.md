@@ -36,6 +36,7 @@ Cloudflare Workers Buildsでは、Root directoryを `/`、Build commandを `pnpm
 - 縦スクロール、目次メニュー、ページ内リンク、読書の進み具合の表示。
 - 1日目・2日目の予定を、日付の見出し付きで縦に続けて表示。
 - 車・山・家などはSVGで描画。人物イラストや外部画像・フォントへの依存はなし。
+- 表紙の風景には、提供写真 `images/nuigurumi.HEIC` のぬいぐるみを背景透過した `public/nuigurumi.png` を重ねる。画像加工は組み込みimagegenで行い、写真の姿・色・質感を保った切り抜きを使用する。
 - 岐阜紹介には、岐阜県と千葉県を色分けした日本地図を表示する。`public/japan-map.svg` は[地球地図日本（国土地理院）](https://www.gsi.go.jp/kankyochiri/gm_jpn.html)を変換した [dataofjapan/land](https://github.com/dataofjapan/land) の都道府県境界を簡略化・加工した略図。沖縄は別縮尺の枠内に表示し、ページ内にも出典を記載する。
 - スマートフォン向けレイアウト、動きを減らす設定、印刷時の両日表示に対応。
 

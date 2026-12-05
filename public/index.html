@@ -13,7 +13,7 @@
 <body>
 <a class="skip" href="#cover">しおりへ</a>
 <header class="site-header">
-  <a href="#cover" class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10M8 13v15h16V13M13 28V18h6v10"/></svg><span>ひろんちの しおり</span></a>
+  <a href="#cover" class="brand" aria-label="一番上へ戻る"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10M8 13v15h16V13M13 28V18h6v10"/></svg></a>
   <div class="header-actions"><button id="ruby-toggle" aria-pressed="true">ふりがな <span>あり</span></button><button id="menu-open" aria-haspopup="dialog"><span class="menu-lines" aria-hidden="true"></span><ruby>目次<rt>もくじ</rt></ruby></button></div>
 </header>
 <div class="reading-progress" aria-hidden="true"><span></span></div>
@@ -21,7 +21,7 @@
 <section id="cover" class="page cover" aria-labelledby="cover-title">
   <div class="cover-top"><span class="date-stamp"><b>12<span>/</span>19</b><small>お<ruby>泊<rt>と</rt></ruby>まりの <ruby>旅<rt>たび</rt></ruby></small></span></div>
   <div class="cover-title"><span class="little-star star-one" aria-hidden="true"><svg class="decoration-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4v24M4 16h24M7.5 7.5l17 17M7.5 24.5l17-17"/></svg></span><h1 id="cover-title">ひろんちへ<br><span><ruby>遊<rt>あそ</rt></ruby>びに行くよ！</span></h1><span class="little-star star-two" aria-hidden="true">✧</span></div>
-  <div class="landscape" role="img" aria-label="岐阜の山から、白い車が道を走り、赤い屋根のおうちへ向かう風景">
+  <div class="landscape" role="img" aria-label="岐阜の山から、白い車が赤い屋根のおうちへ向かう風景。手前には、うす紫色のぬいぐるみが右を向いている">
     <svg viewBox="0 0 1200 440" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="12" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="4"/></filter>
@@ -42,6 +42,8 @@
         <g transform="translate(449 313) rotate(-7)"><ellipse cx="63" cy="69" rx="75" ry="9" fill="#718b70" opacity=".25"/><path d="M-7 35 8 29 27 5h61l27 24 17 8v24H-7Z" fill="#fffcf2" stroke="#6a7d73" stroke-width="3"/><path d="m34 11-15 19h40V11Zm34 0v19h35L83 11Z" fill="#afc8c9"/><path d="M-6 44h15m111-2h10" stroke="#dbb967" stroke-width="6"/><path d="M69 37h9" stroke="#6a7d73" stroke-width="3"/><circle cx="22" cy="60" r="14" fill="#53665e"/><circle cx="103" cy="60" r="14" fill="#53665e"/><g fill="#e8e6d9"><circle cx="22" cy="60" r="6"/><circle cx="103" cy="60" r="6"/></g></g>
         <path d="m288 362 4-13 4 13m-4-6-8-5m8 2 8-7m695 36 4-14 4 14m-4-8-8-5" stroke="#72926b" stroke-width="3" fill="none"/>
       </g>
+      <ellipse cx="357" cy="420" rx="67" ry="7" fill="#718b70" opacity=".18"/>
+      <image href="./nuigurumi.png" x="260" y="265" width="190" height="158" preserveAspectRatio="xMidYMax meet"/>
       <path class="grain-overlay" d="M0 0h1200v440H0Z" fill="url(#grain)"/>
     </svg>
     <span class="scene-label label-gifu">ぎふから</span><span class="scene-label label-home">ひろんちへ</span>
@@ -71,18 +73,18 @@
     <ol class="timeline">
       <li><span class="time">9:00</span><div><h4>りゅうと あやか、<ruby>出発<rt>しゅっぱつ</rt></ruby>！</h4><p>白い カローラクロスで、<ruby>岐阜<rt>ぎふ</rt></ruby>から ひろんちへ <ruby>向<rt>む</rt></ruby>かうよ。</p></div></li>
       <li><span class="time">16:00ごろ</span><div><h4>ひろんちに <ruby>到着<rt>とうちゃく</rt></ruby>！</h4><p>みんなに「こんにちは」。</p></div></li>
-      <li><span class="time">17:00</span><div><h4>あやかさんの お<ruby>雑煮<rt>ぞうに</rt></ruby>づくり</h4><p><ruby>京都<rt>きょうと</rt></ruby>の おいしい <ruby>白味噌<rt>しろみそ</rt></ruby>で、<br>ちょっと ぜいたくな お<ruby>雑煮<rt>ぞうに</rt></ruby>を 作ってくれるよ。<br>ゆうこう、ちょっと キッチン かしてね。</p></div></li>
+      <li><span class="time">17:00</span><div><h4>お<ruby>雑煮<rt>ぞうに</rt></ruby>作り</h4><p><ruby>京都<rt>きょうと</rt></ruby>の<ruby>美味<rt>おい</rt></ruby>しい<ruby>白味噌<rt>しろみそ</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていくよ<br>ちょっと<ruby>贅沢<rt>ぜいたく</rt></ruby>なお<ruby>雑煮<rt>ぞうに</rt></ruby>を作ろうね</p><p>タコパもしたいな</p></div></li>
     </ol>
-    <p class="draft-note">ポーカーセット（トランプと チップセット）を <ruby>持<rt>も</rt></ruby>っていくよ。<br><ruby>大人組<rt>おとなぐみ</rt></ruby>は、テキサスホールデムの ルールを <ruby>覚<rt>おぼ</rt></ruby>えておいてね。</p>
+    <p class="draft-note">ボードゲームを<ruby>持<rt>も</rt></ruby>っていくよ。みんなでやろうね。</p>
   </section>
   <section class="schedule-day" id="day-two" aria-labelledby="day-two-title">
     <h3 class="day-title" id="day-two-title">12/20 <span>2日目</span></h3>
     <ol class="timeline">
-      <li><span class="time">12:00</span><div><h4>どこか カフェで お昼に 行きたいな。</h4></div></li>
+      <li><span class="time">11:00</span><div><h4>どこかカフェでもいく？</h4></div></li>
       <li><span class="time">15:00ごろ</span><div><h4>また <ruby>遊<rt>あそ</rt></ruby>ぼうね</h4><p>ここで <ruby>解散<rt>かいさん</rt></ruby>の <ruby>予定<rt>よてい</rt></ruby>だよ。<br><ruby>岐阜<rt>ぎふ</rt></ruby>までは <ruby>車<rt>くるま</rt></ruby>で 7<ruby>時間<rt>じかん</rt></ruby>。<ruby>思<rt>おも</rt></ruby>いでを のせて、<ruby>帰<rt>かえ</rt></ruby>ろう。</p></div></li>
     </ol>
   </section>
-  <p class="draft-note"><ruby>時刻<rt>じこく</rt></ruby>は <ruby>予定<rt>よてい</rt></ruby>だよ。お昼の カフェは これから <ruby>決<rt>き</rt></ruby>めます。</p>
+  <p class="draft-note"><ruby>時刻<rt>じこく</rt></ruby>は<ruby>予定<rt>よてい</rt></ruby>だよ。</p>
 </section>
 <section class="page ending" id="ending" aria-labelledby="ending-title"><span class="ending-flower" aria-hidden="true"><svg class="decoration-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4v24M4 16h24M7.5 7.5l17 17M7.5 24.5l17-17"/></svg></span><p class="eyebrow">12月19日</p><h2 id="ending-title">楽しい <ruby>時間<rt>じかん</rt></ruby>を、<br>みんなで。</h2><p>ひろんちで、会おうね。</p><a class="back-to-top" href="#cover" aria-label="一番上へ戻る"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></section>
 </main>
